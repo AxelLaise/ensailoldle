@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Loldle</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>🧠 LOLDLE</h1>
+
+    <div class="input-box">
+        <input
+            id="champion-input"
+            list="champions-list"
+            placeholder="Nom du champion"
+        />
+        <datalist id="champions-list"></datalist>
+        <button id="submit-btn" onclick="makeGuess()" disabled>Valider</button>
+    </div>
+
+    <div id="message" style="margin-top: 10px; font-weight: bold;"></div>
+    <button onclick="newGame()">Nouvelle partie</button>
+
+    <div id="results-container">
+        <div class="row header">
+            <div class="cell">Nom</div>
+            <div class="cell">Genre</div>
+            <div class="cell">Région</div>
+            <div class="cell">Type d'attaque</div>
+            <div class="cell">Lane</div>
+            <div class="cell">Classe(s)</div>
+            <div class="cell">Année de sortie</div>
+            <div class="cell">Nombre de skins</div>
+        </div>
+        <div id="results"></div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

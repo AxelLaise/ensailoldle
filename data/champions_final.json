@@ -1,0 +1,3251 @@
+{
+  "Aatrox": {
+    "name": "Aatrox",
+    "title": "the Darkin Blade",
+    "genre": [
+      "Fighter"
+    ],
+    "gender": "male",
+    "resource": "Blood Well",
+    "skinCount": 13,
+    "releaseDate": 2013,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Ahri": {
+    "name": "Ahri",
+    "title": "the Nine-Tailed Fox",
+    "genre": [
+      "Mage",
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 22,
+    "releaseDate": 2011,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Akali": {
+    "name": "Akali",
+    "title": "the Rogue Assassin",
+    "genre": [
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "Energy",
+    "skinCount": 22,
+    "releaseDate": 2010,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "top",
+      "mid"
+    ],
+    "attackType": "close"
+  },
+  "Akshan": {
+    "name": "Akshan",
+    "title": "the Rogue Sentinel",
+    "genre": [
+      "Marksman",
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 4,
+    "releaseDate": 2021,
+    "region": [
+      "shurima"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Alistar": {
+    "name": "Alistar",
+    "title": "the Minotaur",
+    "genre": [
+      "Tank",
+      "Support"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 16,
+    "releaseDate": 2009,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "close"
+  },
+  "Ambessa": {
+    "name": "Ambessa",
+    "title": "Matriarch of War",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "Energy",
+    "skinCount": 2,
+    "releaseDate": 2024,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "close"
+  },
+  "Amumu": {
+    "name": "Amumu",
+    "title": "the Sad Mummy",
+    "genre": [
+      "Tank",
+      "Support"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 15,
+    "releaseDate": 2009,
+    "region": [
+      "shurima"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Anivia": {
+    "name": "Anivia",
+    "title": "the Cryophoenix",
+    "genre": [
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2009,
+    "region": [
+      "freljord"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Annie": {
+    "name": "Annie",
+    "title": "the Dark Child",
+    "genre": [
+      "Mage",
+      "Support"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 18,
+    "releaseDate": 2009,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Aphelios": {
+    "name": "Aphelios",
+    "title": "the Weapon of the Faithful",
+    "genre": [
+      "Marksman"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 7,
+    "releaseDate": 2019,
+    "region": [
+      "mount-targon"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Ashe": {
+    "name": "Ashe",
+    "title": "the Frost Archer",
+    "genre": [
+      "Marksman",
+      "Support"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 20,
+    "releaseDate": 2009,
+    "region": [
+      "freljord"
+    ],
+    "lane": [
+      "bottom",
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Aurelion Sol": {
+    "name": "Aurelion Sol",
+    "title": "The Star Forger",
+    "genre": [
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 6,
+    "releaseDate": 2016,
+    "region": [
+      "mount-targon"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Aurora": {
+    "name": "Aurora",
+    "title": "the Witch Between Worlds",
+    "genre": [
+      "Mage",
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 3,
+    "releaseDate": 2024,
+    "region": [
+      "freljord"
+    ],
+    "lane": [
+      "top",
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Azir": {
+    "name": "Azir",
+    "title": "the Emperor of the Sands",
+    "genre": [
+      "Mage",
+      "Marksman"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 8,
+    "releaseDate": 2014,
+    "region": [
+      "shurima"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Bard": {
+    "name": "Bard",
+    "title": "the Wandering Caretaker",
+    "genre": [
+      "Support",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 9,
+    "releaseDate": 2015,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Bel'Veth": {
+    "name": "Bel'Veth",
+    "title": "the Empress of the Void",
+    "genre": [
+      "Fighter"
+    ],
+    "gender": "female",
+    "resource": "",
+    "skinCount": 4,
+    "releaseDate": 2022,
+    "region": [
+      "void"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Blitzcrank": {
+    "name": "Blitzcrank",
+    "title": "the Great Steam Golem",
+    "genre": [
+      "Tank",
+      "Support"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 16,
+    "releaseDate": 2009,
+    "region": [
+      "zaun"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "close"
+  },
+  "Brand": {
+    "name": "Brand",
+    "title": "the Burning Vengeance",
+    "genre": [
+      "Mage",
+      "Support"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2011,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "jungle",
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Braum": {
+    "name": "Braum",
+    "title": "the Heart of the Freljord",
+    "genre": [
+      "Tank",
+      "Support"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 9,
+    "releaseDate": 2014,
+    "region": [
+      "freljord"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "close"
+  },
+  "Briar": {
+    "name": "Briar",
+    "title": "the Restrained Hunger",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "Fury",
+    "skinCount": 4,
+    "releaseDate": 2023,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Caitlyn": {
+    "name": "Caitlyn",
+    "title": "the Sheriff of Piltover",
+    "genre": [
+      "Marksman"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 20,
+    "releaseDate": 2011,
+    "region": [
+      "piltover"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Camille": {
+    "name": "Camille",
+    "title": "the Steel Shadow",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 8,
+    "releaseDate": 2016,
+    "region": [
+      "piltover"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Cassiopeia": {
+    "name": "Cassiopeia",
+    "title": "the Serpent's Embrace",
+    "genre": [
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 10,
+    "releaseDate": 2010,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Cho'Gath": {
+    "name": "Cho'Gath",
+    "title": "the Terror of the Void",
+    "genre": [
+      "Tank",
+      "Mage"
+    ],
+    "gender": "divers",
+    "resource": "Mana",
+    "skinCount": 12,
+    "releaseDate": 2009,
+    "region": [
+      "void"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Corki": {
+    "name": "Corki",
+    "title": "the Daring Bombardier",
+    "genre": [
+      "Marksman",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 12,
+    "releaseDate": 2009,
+    "region": [
+      "bandle-city"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Darius": {
+    "name": "Darius",
+    "title": "the Hand of Noxus",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 16,
+    "releaseDate": 2012,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Diana": {
+    "name": "Diana",
+    "title": "Scorn of the Moon",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 15,
+    "releaseDate": 2012,
+    "region": [
+      "mount-targon"
+    ],
+    "lane": [
+      "jungle",
+      "mid"
+    ],
+    "attackType": "close"
+  },
+  "Draven": {
+    "name": "Draven",
+    "title": "the Glorious Executioner",
+    "genre": [
+      "Marksman"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 15,
+    "releaseDate": 2012,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Dr. Mundo": {
+    "name": "Dr. Mundo",
+    "title": "the Madman of Zaun",
+    "genre": [
+      "Tank",
+      "Fighter"
+    ],
+    "gender": "male",
+    "resource": "None",
+    "skinCount": 12,
+    "releaseDate": 2009,
+    "region": [
+      "zaun"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Ekko": {
+    "name": "Ekko",
+    "title": "the Boy Who Shattered Time",
+    "genre": [
+      "Assassin",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2015,
+    "region": [
+      "zaun"
+    ],
+    "lane": [
+      "jungle",
+      "mid"
+    ],
+    "attackType": "close"
+  },
+  "Elise": {
+    "name": "Elise",
+    "title": "the Spider Queen",
+    "genre": [
+      "Assassin",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 10,
+    "releaseDate": 2012,
+    "region": [
+      "shadow-isles"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "range"
+  },
+  "Evelynn": {
+    "name": "Evelynn",
+    "title": "Agony's Embrace",
+    "genre": [
+      "Assassin",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 17,
+    "releaseDate": 2009,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Ezreal": {
+    "name": "Ezreal",
+    "title": "the Prodigal Explorer",
+    "genre": [
+      "Marksman",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 22,
+    "releaseDate": 2010,
+    "region": [
+      "piltover"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Fiddlesticks": {
+    "name": "Fiddlesticks",
+    "title": "the Ancient Fear",
+    "genre": [
+      "Mage",
+      "Support"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2009,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Fiora": {
+    "name": "Fiora",
+    "title": "the Grand Duelist",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 17,
+    "releaseDate": 2012,
+    "region": [
+      "demacia"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Fizz": {
+    "name": "Fizz",
+    "title": "the Tidal Trickster",
+    "genre": [
+      "Assassin",
+      "Fighter"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 14,
+    "releaseDate": 2011,
+    "region": [
+      "bilgewater"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "close"
+  },
+  "Galio": {
+    "name": "Galio",
+    "title": "the Colossus",
+    "genre": [
+      "Tank",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 11,
+    "releaseDate": 2010,
+    "region": [
+      "demacia"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "close"
+  },
+  "Gangplank": {
+    "name": "Gangplank",
+    "title": "the Saltwater Scourge",
+    "genre": [
+      "Fighter"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2009,
+    "region": [
+      "bilgewater"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Garen": {
+    "name": "Garen",
+    "title": "The Might of Demacia",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "None",
+    "skinCount": 17,
+    "releaseDate": 2010,
+    "region": [
+      "demacia"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Gnar": {
+    "name": "Gnar",
+    "title": "the Missing Link",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Rage",
+    "skinCount": 11,
+    "releaseDate": 2014,
+    "region": [
+      "freljord"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Gragas": {
+    "name": "Gragas",
+    "title": "the Rabble Rouser",
+    "genre": [
+      "Fighter",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 15,
+    "releaseDate": 2010,
+    "region": [
+      "freljord"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Graves": {
+    "name": "Graves",
+    "title": "the Outlaw",
+    "genre": [
+      "Marksman"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 14,
+    "releaseDate": 2011,
+    "region": [
+      "bilgewater"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Gwen": {
+    "name": "Gwen",
+    "title": "The Hallowed Seamstress",
+    "genre": [
+      "Fighter"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 6,
+    "releaseDate": 2021,
+    "region": [
+      "shadow-isles"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Hecarim": {
+    "name": "Hecarim",
+    "title": "the Shadow of War",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2012,
+    "region": [
+      "shadow-isles"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Heimerdinger": {
+    "name": "Heimerdinger",
+    "title": "the Revered Inventor",
+    "genre": [
+      "Mage",
+      "Support"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 10,
+    "releaseDate": 2009,
+    "region": [
+      "piltover"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Hwei": {
+    "name": "Hwei",
+    "title": "the Visionary",
+    "genre": [
+      "Mage",
+      "Support"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 3,
+    "releaseDate": 2023,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "mid",
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Illaoi": {
+    "name": "Illaoi",
+    "title": "the Kraken Priestess",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 6,
+    "releaseDate": 2015,
+    "region": [
+      "bilgewater"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Irelia": {
+    "name": "Irelia",
+    "title": "the Blade Dancer",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 16,
+    "releaseDate": 2010,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "top",
+      "mid"
+    ],
+    "attackType": "close"
+  },
+  "Ivern": {
+    "name": "Ivern",
+    "title": "the Green Father",
+    "genre": [
+      "Support",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 6,
+    "releaseDate": 2016,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Janna": {
+    "name": "Janna",
+    "title": "the Storm's Fury",
+    "genre": [
+      "Support",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 17,
+    "releaseDate": 2009,
+    "region": [
+      "zaun"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Jarvan IV": {
+    "name": "Jarvan IV",
+    "title": "the Exemplar of Demacia",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 16,
+    "releaseDate": 2011,
+    "region": [
+      "demacia"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Jax": {
+    "name": "Jax",
+    "title": "Grandmaster at Arms",
+    "genre": [
+      "Fighter"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 17,
+    "releaseDate": 2009,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "top",
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Jayce": {
+    "name": "Jayce",
+    "title": "the Defender of Tomorrow",
+    "genre": [
+      "Fighter",
+      "Marksman"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 12,
+    "releaseDate": 2012,
+    "region": [
+      "piltover"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Jhin": {
+    "name": "Jhin",
+    "title": "the Virtuoso",
+    "genre": [
+      "Marksman",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2016,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Jinx": {
+    "name": "Jinx",
+    "title": "the Loose Cannon",
+    "genre": [
+      "Marksman"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 15,
+    "releaseDate": 2013,
+    "region": [
+      "zaun"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Kai'Sa": {
+    "name": "Kai'Sa",
+    "title": "Daughter of the Void",
+    "genre": [
+      "Marksman",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 16,
+    "releaseDate": 2018,
+    "region": [
+      "void"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Kalista": {
+    "name": "Kalista",
+    "title": "the Spear of Vengeance",
+    "genre": [
+      "Marksman"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 7,
+    "releaseDate": 2014,
+    "region": [
+      "shadow-isles"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Karma": {
+    "name": "Karma",
+    "title": "the Enlightened One",
+    "genre": [
+      "Mage",
+      "Support"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 16,
+    "releaseDate": 2011,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "mid",
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Karthus": {
+    "name": "Karthus",
+    "title": "the Deathsinger",
+    "genre": [
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 11,
+    "releaseDate": 2009,
+    "region": [
+      "shadow-isles"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Kassadin": {
+    "name": "Kassadin",
+    "title": "the Void Walker",
+    "genre": [
+      "Assassin",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 10,
+    "releaseDate": 2009,
+    "region": [
+      "void"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "close"
+  },
+  "Katarina": {
+    "name": "Katarina",
+    "title": "the Sinister Blade",
+    "genre": [
+      "Assassin",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "None",
+    "skinCount": 19,
+    "releaseDate": 2009,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "close"
+  },
+  "Kayle": {
+    "name": "Kayle",
+    "title": "the Righteous",
+    "genre": [
+      "Mage",
+      "Marksman"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 18,
+    "releaseDate": 2009,
+    "region": [
+      "demacia"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Kayn": {
+    "name": "Kayn",
+    "title": "the Shadow Reaper",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 8,
+    "releaseDate": 2017,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Kennen": {
+    "name": "Kennen",
+    "title": "the Heart of the Tempest",
+    "genre": [
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Energy",
+    "skinCount": 11,
+    "releaseDate": 2010,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "range"
+  },
+  "Kha'Zix": {
+    "name": "Kha'Zix",
+    "title": "the Voidreaver",
+    "genre": [
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 9,
+    "releaseDate": 2012,
+    "region": [
+      "void"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Kindred": {
+    "name": "Kindred",
+    "title": "The Eternal Hunters",
+    "genre": [
+      "Marksman"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 9,
+    "releaseDate": 2015,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "range"
+  },
+  "Kled": {
+    "name": "Kled",
+    "title": "the Cantankerous Cavalier",
+    "genre": [
+      "Fighter"
+    ],
+    "gender": "male",
+    "resource": "Courage",
+    "skinCount": 5,
+    "releaseDate": 2016,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Kog'Maw": {
+    "name": "Kog'Maw",
+    "title": "the Mouth of the Abyss",
+    "genre": [
+      "Marksman",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 16,
+    "releaseDate": 2010,
+    "region": [
+      "void"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "K'Sante": {
+    "name": "K'Sante",
+    "title": "the Pride of Nazumah",
+    "genre": [
+      "Tank",
+      "Fighter"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 4,
+    "releaseDate": 2022,
+    "region": [
+      "shurima"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "LeBlanc": {
+    "name": "LeBlanc",
+    "title": "the Deceiver",
+    "genre": [
+      "Assassin",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 14,
+    "releaseDate": 2010,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Lee Sin": {
+    "name": "Lee Sin",
+    "title": "the Blind Monk",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Energy",
+    "skinCount": 20,
+    "releaseDate": 2011,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Leona": {
+    "name": "Leona",
+    "title": "the Radiant Dawn",
+    "genre": [
+      "Tank",
+      "Support"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 18,
+    "releaseDate": 2011,
+    "region": [
+      "mount-targon"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "close"
+  },
+  "Lillia": {
+    "name": "Lillia",
+    "title": "the Bashful Bloom",
+    "genre": [
+      "Fighter",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 6,
+    "releaseDate": 2020,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Lissandra": {
+    "name": "Lissandra",
+    "title": "the Ice Witch",
+    "genre": [
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 10,
+    "releaseDate": 2013,
+    "region": [
+      "freljord"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Lucian": {
+    "name": "Lucian",
+    "title": "the Purifier",
+    "genre": [
+      "Marksman",
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 15,
+    "releaseDate": 2013,
+    "region": [
+      "demacia"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Lulu": {
+    "name": "Lulu",
+    "title": "the Fae Sorceress",
+    "genre": [
+      "Support",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 14,
+    "releaseDate": 2012,
+    "region": [
+      "bandle-city"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Lux": {
+    "name": "Lux",
+    "title": "the Lady of Luminosity",
+    "genre": [
+      "Mage",
+      "Support"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 23,
+    "releaseDate": 2010,
+    "region": [
+      "demacia"
+    ],
+    "lane": [
+      "mid",
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Malphite": {
+    "name": "Malphite",
+    "title": "Shard of the Monolith",
+    "genre": [
+      "Tank",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 15,
+    "releaseDate": 2009,
+    "region": [
+      "ixtal"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Malzahar": {
+    "name": "Malzahar",
+    "title": "the Prophet of the Void",
+    "genre": [
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 14,
+    "releaseDate": 2010,
+    "region": [
+      "void"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Maokai": {
+    "name": "Maokai",
+    "title": "the Twisted Treant",
+    "genre": [
+      "Tank",
+      "Support"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 11,
+    "releaseDate": 2011,
+    "region": [
+      "shadow-isles"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "close"
+  },
+  "Master Yi": {
+    "name": "Master Yi",
+    "title": "the Wuju Bladesman",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 18,
+    "releaseDate": 2009,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Mel": {
+    "name": "Mel",
+    "title": "the Soul's Reflection",
+    "genre": [
+      "Mage",
+      "Support"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 3,
+    "releaseDate": 2025,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Milio": {
+    "name": "Milio",
+    "title": "The Gentle Flame",
+    "genre": [
+      "Support",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 4,
+    "releaseDate": 2023,
+    "region": [
+      "ixtal"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Miss Fortune": {
+    "name": "Miss Fortune",
+    "title": "the Bounty Hunter",
+    "genre": [
+      "Marksman",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 23,
+    "releaseDate": 2010,
+    "region": [
+      "bilgewater"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Wukong": {
+    "name": "Wukong",
+    "title": "the Monkey King",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 10,
+    "releaseDate": 2011,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Mordekaiser": {
+    "name": "Mordekaiser",
+    "title": "the Iron Revenant",
+    "genre": [
+      "Fighter",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Shield",
+    "skinCount": 13,
+    "releaseDate": 2010,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Morgana": {
+    "name": "Morgana",
+    "title": "the Fallen",
+    "genre": [
+      "Support",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 18,
+    "releaseDate": 2009,
+    "region": [
+      "demacia"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "close"
+  },
+  "Naafiri": {
+    "name": "Naafiri",
+    "title": "the Hound of a Hundred Bites",
+    "genre": [
+      "Assassin",
+      "Fighter"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 4,
+    "releaseDate": 2023,
+    "region": [
+      "shurima"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "close"
+  },
+  "Nami": {
+    "name": "Nami",
+    "title": "the Tidecaller",
+    "genre": [
+      "Support",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 15,
+    "releaseDate": 2012,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Nasus": {
+    "name": "Nasus",
+    "title": "the Curator of the Sands",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 14,
+    "releaseDate": 2009,
+    "region": [
+      "shurima"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Nautilus": {
+    "name": "Nautilus",
+    "title": "the Titan of the Depths",
+    "genre": [
+      "Tank",
+      "Support"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 12,
+    "releaseDate": 2012,
+    "region": [
+      "bilgewater"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "close"
+  },
+  "Neeko": {
+    "name": "Neeko",
+    "title": "the Curious Chameleon",
+    "genre": [
+      "Mage",
+      "Support"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 10,
+    "releaseDate": 2018,
+    "region": [
+      "ixtal"
+    ],
+    "lane": [
+      "mid",
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Nidalee": {
+    "name": "Nidalee",
+    "title": "the Bestial Huntress",
+    "genre": [
+      "Assassin",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 17,
+    "releaseDate": 2009,
+    "region": [
+      "ixtal"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "range"
+  },
+  "Nilah": {
+    "name": "Nilah",
+    "title": "the Joy Unbound",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 4,
+    "releaseDate": 2022,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "close"
+  },
+  "Nocturne": {
+    "name": "Nocturne",
+    "title": "the Eternal Nightmare",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "divers",
+    "resource": "Mana",
+    "skinCount": 11,
+    "releaseDate": 2011,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Nunu & Willump": {
+    "name": "Nunu & Willump",
+    "title": "the Boy and His Yeti",
+    "genre": [
+      "Tank",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2009,
+    "region": [
+      "freljord"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Olaf": {
+    "name": "Olaf",
+    "title": "the Berserker",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 12,
+    "releaseDate": 2010,
+    "region": [
+      "freljord"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Orianna": {
+    "name": "Orianna",
+    "title": "the Lady of Clockwork",
+    "genre": [
+      "Mage",
+      "Support"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2011,
+    "region": [
+      "piltover"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Ornn": {
+    "name": "Ornn",
+    "title": "The Fire below the Mountain",
+    "genre": [
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 6,
+    "releaseDate": 2017,
+    "region": [
+      "freljord"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Pantheon": {
+    "name": "Pantheon",
+    "title": "the Unbreakable Spear",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 14,
+    "releaseDate": 2010,
+    "region": [
+      "mount-targon"
+    ],
+    "lane": [
+      "top",
+      "support"
+    ],
+    "attackType": "close"
+  },
+  "Poppy": {
+    "name": "Poppy",
+    "title": "Keeper of the Hammer",
+    "genre": [
+      "Tank",
+      "Fighter"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2010,
+    "region": [
+      "demacia"
+    ],
+    "lane": [
+      "top",
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Pyke": {
+    "name": "Pyke",
+    "title": "the Bloodharbor Ripper",
+    "genre": [
+      "Support",
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2018,
+    "region": [
+      "bilgewater"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "close"
+  },
+  "Qiyana": {
+    "name": "Qiyana",
+    "title": "Empress of the Elements",
+    "genre": [
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 10,
+    "releaseDate": 2019,
+    "region": [
+      "ixtal"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "close"
+  },
+  "Quinn": {
+    "name": "Quinn",
+    "title": "Demacia's Wings",
+    "genre": [
+      "Marksman",
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 7,
+    "releaseDate": 2013,
+    "region": [
+      "demacia"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "range"
+  },
+  "Rakan": {
+    "name": "Rakan",
+    "title": "The Charmer",
+    "genre": [
+      "Support"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2017,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "close"
+  },
+  "Rammus": {
+    "name": "Rammus",
+    "title": "the Armordillo",
+    "genre": [
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 12,
+    "releaseDate": 2009,
+    "region": [
+      "shurima"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Rek'Sai": {
+    "name": "Rek'Sai",
+    "title": "the Void Burrower",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "female",
+    "resource": "Rage",
+    "skinCount": 6,
+    "releaseDate": 2014,
+    "region": [
+      "void"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Rell": {
+    "name": "Rell",
+    "title": "the Iron Maiden",
+    "genre": [
+      "Tank",
+      "Support"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 5,
+    "releaseDate": 2020,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "close"
+  },
+  "Renata Glasc": {
+    "name": "Renata Glasc",
+    "title": "the Chem-Baroness",
+    "genre": [
+      "Support",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 6,
+    "releaseDate": 2022,
+    "region": [
+      "zaun"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Renekton": {
+    "name": "Renekton",
+    "title": "the Butcher of the Sands",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Fury",
+    "skinCount": 16,
+    "releaseDate": 2011,
+    "region": [
+      "shurima"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Rengar": {
+    "name": "Rengar",
+    "title": "the Pridestalker",
+    "genre": [
+      "Assassin",
+      "Fighter"
+    ],
+    "gender": "male",
+    "resource": "Ferocity",
+    "skinCount": 9,
+    "releaseDate": 2012,
+    "region": [
+      "ixtal"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Riven": {
+    "name": "Riven",
+    "title": "the Exile",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "None",
+    "skinCount": 18,
+    "releaseDate": 2011,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Rumble": {
+    "name": "Rumble",
+    "title": "the Mechanized Menace",
+    "genre": [
+      "Fighter",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Heat",
+    "skinCount": 7,
+    "releaseDate": 2011,
+    "region": [
+      "bandle-city"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Ryze": {
+    "name": "Ryze",
+    "title": "the Rune Mage",
+    "genre": [
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 15,
+    "releaseDate": 2009,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Samira": {
+    "name": "Samira",
+    "title": "the Desert Rose",
+    "genre": [
+      "Marksman",
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 7,
+    "releaseDate": 2020,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Sejuani": {
+    "name": "Sejuani",
+    "title": "Fury of the North",
+    "genre": [
+      "Tank"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2012,
+    "region": [
+      "freljord"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Senna": {
+    "name": "Senna",
+    "title": "the Redeemer",
+    "genre": [
+      "Support",
+      "Marksman"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 11,
+    "releaseDate": 2019,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "bottom",
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Seraphine": {
+    "name": "Seraphine",
+    "title": "the Starry-Eyed Songstress",
+    "genre": [
+      "Support",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 11,
+    "releaseDate": 2020,
+    "region": [
+      "piltover"
+    ],
+    "lane": [
+      "bottom",
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Sett": {
+    "name": "Sett",
+    "title": "the Boss",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Grit",
+    "skinCount": 11,
+    "releaseDate": 2020,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Shaco": {
+    "name": "Shaco",
+    "title": "the Demon Jester",
+    "genre": [
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 16,
+    "releaseDate": 2009,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Shen": {
+    "name": "Shen",
+    "title": "the Eye of Twilight",
+    "genre": [
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Energy",
+    "skinCount": 13,
+    "releaseDate": 2010,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Shyvana": {
+    "name": "Shyvana",
+    "title": "the Half-Dragon",
+    "genre": [
+      "Fighter",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Fury",
+    "skinCount": 9,
+    "releaseDate": 2011,
+    "region": [
+      "demacia"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Singed": {
+    "name": "Singed",
+    "title": "the Mad Chemist",
+    "genre": [
+      "Tank",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2009,
+    "region": [
+      "zaun"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Sion": {
+    "name": "Sion",
+    "title": "The Undead Juggernaut",
+    "genre": [
+      "Tank",
+      "Fighter"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 11,
+    "releaseDate": 2009,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Sivir": {
+    "name": "Sivir",
+    "title": "the Battle Mistress",
+    "genre": [
+      "Marksman"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 19,
+    "releaseDate": 2009,
+    "region": [
+      "shurima"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Skarner": {
+    "name": "Skarner",
+    "title": "the Primordial Sovereign",
+    "genre": [
+      "Tank",
+      "Fighter"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 7,
+    "releaseDate": 2011,
+    "region": [
+      "ixtal"
+    ],
+    "lane": [
+      "top",
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Smolder": {
+    "name": "Smolder",
+    "title": "the Fiery Fledgling",
+    "genre": [
+      "Marksman",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 3,
+    "releaseDate": 2024,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Sona": {
+    "name": "Sona",
+    "title": "Maven of the Strings",
+    "genre": [
+      "Support",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 16,
+    "releaseDate": 2010,
+    "region": [
+      "demacia"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Soraka": {
+    "name": "Soraka",
+    "title": "the Starchild",
+    "genre": [
+      "Support",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 18,
+    "releaseDate": 2009,
+    "region": [
+      "mount-targon"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Swain": {
+    "name": "Swain",
+    "title": "the Noxian Grand General",
+    "genre": [
+      "Mage",
+      "Support"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 10,
+    "releaseDate": 2010,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Sylas": {
+    "name": "Sylas",
+    "title": "the Unshackled",
+    "genre": [
+      "Mage",
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 10,
+    "releaseDate": 2019,
+    "region": [
+      "demacia"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "close"
+  },
+  "Syndra": {
+    "name": "Syndra",
+    "title": "the Dark Sovereign",
+    "genre": [
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 14,
+    "releaseDate": 2012,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Tahm Kench": {
+    "name": "Tahm Kench",
+    "title": "The River King",
+    "genre": [
+      "Tank",
+      "Support"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 7,
+    "releaseDate": 2015,
+    "region": [
+      "bilgewater"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Taliyah": {
+    "name": "Taliyah",
+    "title": "the Stoneweaver",
+    "genre": [
+      "Mage",
+      "Support"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 7,
+    "releaseDate": 2016,
+    "region": [
+      "shurima"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "range"
+  },
+  "Talon": {
+    "name": "Talon",
+    "title": "the Blade's Shadow",
+    "genre": [
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2011,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "close"
+  },
+  "Taric": {
+    "name": "Taric",
+    "title": "the Shield of Valoran",
+    "genre": [
+      "Support",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 8,
+    "releaseDate": 2009,
+    "region": [
+      "mount-targon"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "close"
+  },
+  "Teemo": {
+    "name": "Teemo",
+    "title": "the Swift Scout",
+    "genre": [
+      "Marksman",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 16,
+    "releaseDate": 2009,
+    "region": [
+      "bandle-city"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "range"
+  },
+  "Thresh": {
+    "name": "Thresh",
+    "title": "the Chain Warden",
+    "genre": [
+      "Support",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 17,
+    "releaseDate": 2013,
+    "region": [
+      "shadow-isles"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "close"
+  },
+  "Tristana": {
+    "name": "Tristana",
+    "title": "the Yordle Gunner",
+    "genre": [
+      "Marksman",
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 17,
+    "releaseDate": 2009,
+    "region": [
+      "bandle-city"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Trundle": {
+    "name": "Trundle",
+    "title": "the Troll King",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 9,
+    "releaseDate": 2010,
+    "region": [
+      "freljord"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Tryndamere": {
+    "name": "Tryndamere",
+    "title": "the Barbarian King",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Fury",
+    "skinCount": 14,
+    "releaseDate": 2009,
+    "region": [
+      "freljord"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Twisted Fate": {
+    "name": "Twisted Fate",
+    "title": "the Card Master",
+    "genre": [
+      "Mage",
+      "Marksman"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 17,
+    "releaseDate": 2009,
+    "region": [
+      "bilgewater"
+    ],
+    "lane": [
+      "mid",
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Twitch": {
+    "name": "Twitch",
+    "title": "the Plague Rat",
+    "genre": [
+      "Marksman",
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 15,
+    "releaseDate": 2009,
+    "region": [
+      "zaun"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Udyr": {
+    "name": "Udyr",
+    "title": "the Spirit Walker",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 7,
+    "releaseDate": 2009,
+    "region": [
+      "freljord"
+    ],
+    "lane": [
+      "top",
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Urgot": {
+    "name": "Urgot",
+    "title": "the Dreadnought",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 8,
+    "releaseDate": 2010,
+    "region": [
+      "zaun"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Varus": {
+    "name": "Varus",
+    "title": "the Arrow of Retribution",
+    "genre": [
+      "Marksman",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 16,
+    "releaseDate": 2012,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Vayne": {
+    "name": "Vayne",
+    "title": "the Night Hunter",
+    "genre": [
+      "Marksman",
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 19,
+    "releaseDate": 2011,
+    "region": [
+      "demacia"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Veigar": {
+    "name": "Veigar",
+    "title": "the Tiny Master of Evil",
+    "genre": [
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 16,
+    "releaseDate": 2009,
+    "region": [
+      "bandle-city"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Vel'Koz": {
+    "name": "Vel'Koz",
+    "title": "the Eye of the Void",
+    "genre": [
+      "Mage",
+      "Support"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 7,
+    "releaseDate": 2014,
+    "region": [
+      "void"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Vex": {
+    "name": "Vex",
+    "title": "the Gloomist",
+    "genre": [
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 4,
+    "releaseDate": 2021,
+    "region": [
+      "shadow-isles"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Vi": {
+    "name": "Vi",
+    "title": "the Piltover Enforcer",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 14,
+    "releaseDate": 2012,
+    "region": [
+      "piltover"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Viego": {
+    "name": "Viego",
+    "title": "The Ruined King",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "None",
+    "skinCount": 8,
+    "releaseDate": 2021,
+    "region": [
+      "shadow-isles"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Viktor": {
+    "name": "Viktor",
+    "title": "the Herald of the Arcane",
+    "genre": [
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 9,
+    "releaseDate": 2011,
+    "region": [
+      "zaun"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Vladimir": {
+    "name": "Vladimir",
+    "title": "the Crimson Reaper",
+    "genre": [
+      "Mage",
+      "Fighter"
+    ],
+    "gender": "male",
+    "resource": "Crimson Rush",
+    "skinCount": 14,
+    "releaseDate": 2010,
+    "region": [
+      "noxus"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "close"
+  },
+  "Volibear": {
+    "name": "Volibear",
+    "title": "the Relentless Storm",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 11,
+    "releaseDate": 2011,
+    "region": [
+      "freljord"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Warwick": {
+    "name": "Warwick",
+    "title": "the Uncaged Wrath of Zaun",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 16,
+    "releaseDate": 2009,
+    "region": [
+      "zaun"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Xayah": {
+    "name": "Xayah",
+    "title": "the Rebel",
+    "genre": [
+      "Marksman"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2017,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Xerath": {
+    "name": "Xerath",
+    "title": "the Magus Ascendant",
+    "genre": [
+      "Mage",
+      "Support"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 9,
+    "releaseDate": 2011,
+    "region": [
+      "shurima"
+    ],
+    "lane": [
+      "mid",
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Xin Zhao": {
+    "name": "Xin Zhao",
+    "title": "the Seneschal of Demacia",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 12,
+    "releaseDate": 2010,
+    "region": [
+      "demacia"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Yasuo": {
+    "name": "Yasuo",
+    "title": "the Unforgiven",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Flow",
+    "skinCount": 18,
+    "releaseDate": 2013,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "top",
+      "mid",
+      "bottom"
+    ],
+    "attackType": "close"
+  },
+  "Yone": {
+    "name": "Yone",
+    "title": "the Unforgotten",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Flow",
+    "skinCount": 12,
+    "releaseDate": 2020,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "top",
+      "mid"
+    ],
+    "attackType": "close"
+  },
+  "Yorick": {
+    "name": "Yorick",
+    "title": "Shepherd of Souls",
+    "genre": [
+      "Fighter",
+      "Tank"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 10,
+    "releaseDate": 2011,
+    "region": [
+      "shadow-isles"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Yunara": {
+    "name": "Yunara",
+    "title": "the Unbroken Faith",
+    "genre": [
+      "Marksman"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 2,
+    "releaseDate": 2011,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Yuumi": {
+    "name": "Yuumi",
+    "title": "the Magical Cat",
+    "genre": [
+      "Support",
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 10,
+    "releaseDate": 2019,
+    "region": [
+      "bandle-city"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "close"
+  },
+  "Zaahen": {
+    "name": "Zaahen",
+    "title": "The Unsundered",
+    "genre": [
+      "Fighter",
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 2,
+    "releaseDate": 2025,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "top"
+    ],
+    "attackType": "close"
+  },
+  "Zac": {
+    "name": "Zac",
+    "title": "the Secret Weapon",
+    "genre": [
+      "Tank",
+      "Fighter"
+    ],
+    "gender": "male",
+    "resource": "None",
+    "skinCount": 7,
+    "releaseDate": 2013,
+    "region": [
+      "zaun"
+    ],
+    "lane": [
+      "jungle"
+    ],
+    "attackType": "close"
+  },
+  "Zed": {
+    "name": "Zed",
+    "title": "the Master of Shadows",
+    "genre": [
+      "Assassin"
+    ],
+    "gender": "male",
+    "resource": "Energy",
+    "skinCount": 15,
+    "releaseDate": 2012,
+    "region": [
+      "ionia"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "close"
+  },
+  "Zeri": {
+    "name": "Zeri",
+    "title": "The Spark of Zaun",
+    "genre": [
+      "Marksman"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 7,
+    "releaseDate": 2022,
+    "region": [
+      "zaun"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Ziggs": {
+    "name": "Ziggs",
+    "title": "the Hexplosives Expert",
+    "genre": [
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 12,
+    "releaseDate": 2012,
+    "region": [
+      "zaun"
+    ],
+    "lane": [
+      "bottom"
+    ],
+    "attackType": "range"
+  },
+  "Zilean": {
+    "name": "Zilean",
+    "title": "the Chronokeeper",
+    "genre": [
+      "Support",
+      "Mage"
+    ],
+    "gender": "male",
+    "resource": "Mana",
+    "skinCount": 9,
+    "releaseDate": 2009,
+    "region": [
+      "runeterra"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "range"
+  },
+  "Zoe": {
+    "name": "Zoe",
+    "title": "the Aspect of Twilight",
+    "genre": [
+      "Mage"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 10,
+    "releaseDate": 2017,
+    "region": [
+      "mount-targon"
+    ],
+    "lane": [
+      "mid"
+    ],
+    "attackType": "range"
+  },
+  "Zyra": {
+    "name": "Zyra",
+    "title": "Rise of the Thorns",
+    "genre": [
+      "Mage",
+      "Support"
+    ],
+    "gender": "female",
+    "resource": "Mana",
+    "skinCount": 13,
+    "releaseDate": 2012,
+    "region": [
+      "ixtal"
+    ],
+    "lane": [
+      "support"
+    ],
+    "attackType": "range"
+  }
+}
